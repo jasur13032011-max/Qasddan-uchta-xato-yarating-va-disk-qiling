@@ -1,0 +1,1 @@
+# Qasddan-uchta-xato-yarating-va-disk-qiling
